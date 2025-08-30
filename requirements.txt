@@ -1,0 +1,7 @@
+opencv-python==4.9.0.80
+mediapipe==0.10.21
+numpy==1.26.4
+pygame==2.6.1
+requests==2.32.3
+Pillow==10.4.0
+scikit-image==0.24.0
